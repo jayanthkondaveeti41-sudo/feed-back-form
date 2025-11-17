@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Feedback Form</title>
+
+    <style>
+        /* ---- Global Reset ---- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7QCNIWxvOfjZxKI8E0iq3JhH8ImAJsOgELA&s");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* ---- Form Card ---- */
+        .container {
+            width: 420px;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+            color: white;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+
+        h2 {
+            font-size: 20px;
+            margin: 15px 0 8px 0;
+            color: #ffffff;
+        }
+
+        label {
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            margin-bottom: 15px;
+            border: none;
+            outline: none;
+            border-radius: 5px;
+        }
+
+        input, select, textarea {
+            background: rgba(255, 255, 255, 0.85);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .checkbox-group input {
+            width: auto;
+            margin-left: 10px;
+        }
+
+        /* ---- Submit Button ---- */
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #0047ab;
+            color: white;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s ease;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #003380;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <form class="container">
+        <h1>Feedback Form</h1>
+
+        <!-- Personal Info -->
+        <h2>Personal Info</h2>
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Enter password" required>
+
+        <!-- Emotions -->
+        <h2>Emotions</h2>
+        <ul class="checkbox-group">
+            <li><label>Angry <input type="checkbox" value="angry"></label></li>
+            <li><label>Sad <input type="checkbox" value="sad"></label></li>
+            <li><label>Happy <input type="checkbox" value="happy"></label></li>
+            <li><label>Excited <input type="checkbox" value="excited"></label></li>
+        </ul>
+
+        <!-- Rating -->
+        <h2>Website Experience</h2>
+        <label>Rate us:</label>
+        <select>
+            <option>Excellent</option>
+            <option>Good</option>
+            <option>Average</option>
+            <option>Poor</option>
+        </select>
+
+        <!-- Comments -->
+        <h2>Additional Comments</h2>
+        <textarea rows="4" placeholder="Enter your comments"></textarea>
+
+        <!-- Location -->
+        <h2>Location</h2>
+        <input type="text" placeholder="Enter your location">
+
+        <!-- Submit -->
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>
+</body></html>
